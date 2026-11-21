@@ -98,6 +98,9 @@ $\bullet$ Chevalley Property of Module-finite Hopf Algebras via Discriminant Ide
 
 $\bullet$ Unimodular Module Categories Arising from Module-Finite Hopf Algebras, The 11th National Conference on Hopf Algebras, [Yangzhou University](https://www.yzu.edu.cn/), China, Aug. 29, 2026.
 
+$\bullet$ Homological properties of quantum groups governed by small quantum group, Workshop on Tensor Categories and Related Topics, [Shanghai Institute for Mathematics
+and Interdisciplinary Sciences](https://www.simis.cn/), China, Nov. 21, 2026.
+
 
 
 
